@@ -1,6 +1,7 @@
 # Sending a Message
 
-Sending messages can be done using the `send_message` method of the `PushManager` class.  There are API [restrictions](https://pushover.net/api#limits) that are required by Pushover but are NOT handled by `py_pushover`. 
+Sending messages can be done using the `send_message` method of the `PushManager` class.  There are API [restrictions](https://pushover.net/api#limits) that are required by Pushover but are NOT handled by `py_pushover`. It is intended that the user will maintain all of these requirements. 
+
 The `PushManager` requires an app_token for the `send_message` method to work. 
 
 ## Basic Flow

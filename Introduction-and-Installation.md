@@ -1,6 +1,7 @@
 # Introduction
 
 `py_pushover` is a object oriented wrapper to the [Pushover API](https://pushover.net/api).  This module supports Python 2.7.x and Python 3.x.  
+
 # Installation steps
 ## Using PyPi (pip)
 

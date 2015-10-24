@@ -10,9 +10,9 @@ The `PushManager` requires an app_token for the `send_message` method to work.
 
     `pm = py_po.PushManager(<app_token>, <group/user key>)`
 
-2. Call the `send_message` method:
+2. Call the `push_message` method:
 
-    `pm.send_message('Message Body')`
+    `pm.push_message('Message Body')`
 
 ## Supported Add'l Parameters
 * `client` (string): user or group id to send the message to

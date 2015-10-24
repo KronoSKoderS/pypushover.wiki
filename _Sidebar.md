@@ -2,7 +2,7 @@
 
 
 1. [Introduction and Installation](https://github.com/KronosKoderS/py_pushover/wiki/Introduction-and-Installation)
-2. Sending Messages
+2. [Sending Messages](https://github.com/KronosKoderS/py_pushover/wiki/Sending-Messages)
 3. User/Group Verification
 4. Receipts and Callback
 5. Group Management

@@ -1,5 +1,20 @@
 # Introduction
 
+`py_pushover` is a object oriented wrapper to the [Pushover API](https://pushover.net/api).  This module supports Python 2.7.x and Python 3.x.  
 # Installation steps
 ## Using PyPi (pip)
+
+py_pushover is available using pip:
+
+    pip install py-pushover
+
 ## Manual Installation
+
+1. Download the source files to your desired location.  Some suggested ways to download the source code:
+    * `git clone github.com:KronosKoderS/py_pushover.git`
+    * [Download a `.zip` copy](https://github.com/KronosKoderS/py_pushover/archive/master.zip)
+2. Navigate to the source code and run the following command:
+
+    python setup.py install
+
+Installation is now complete.  

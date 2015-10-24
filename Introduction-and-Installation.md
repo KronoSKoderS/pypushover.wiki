@@ -24,6 +24,6 @@ py_pushover is available using pip:
     * [Download a `.zip` copy](https://github.com/KronosKoderS/py_pushover/archive/master.zip)
 2. Navigate to the source code and run the following command:
 
-    python setup.py install
+        python setup.py install
 
 Installation is now complete.  

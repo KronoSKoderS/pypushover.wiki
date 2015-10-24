@@ -4,7 +4,7 @@
 
 # Basic Usage
 
-Below is a basic example of how to send a message using the py_pushover module
+Below is a basic example of how to send a message using the `py_pushover` module
 
     import py_pushover as py_po
     pm = py_po.PushManager(<app_token>, group_key=<group_token>)

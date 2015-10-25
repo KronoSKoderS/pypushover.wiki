@@ -1,4 +1,4 @@
-Welcome to the py_pushover wiki!  For now this is going to be the place for the official documentation of py_pushover.  
+Welcome to the `py_pushover` wiki!  This is the place of the official documentation of `py_pushover`.  This module attempts to match as best as possible the API instituted from the [Pushover API](https://pushover.net/api).  
 
 ## Contents
 1. [Introduction and Installation](https://github.com/KronosKoderS/py_pushover/wiki/Introduction-and-Installation)

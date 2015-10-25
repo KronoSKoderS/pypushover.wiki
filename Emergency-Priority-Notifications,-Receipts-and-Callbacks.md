@@ -35,3 +35,9 @@ Callback URLS can be used instead of polling periodically the Pushover API.  Onc
                break
         else:
            raise SystemError("receipt checking timed out")
+
+## Cancelling Retries
+
+If you want to cancel retries to a user, simply use the `cancel_retries` method:
+  
+    pm.cancel_retries(rec)

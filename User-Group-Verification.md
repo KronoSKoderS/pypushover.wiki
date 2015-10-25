@@ -11,10 +11,10 @@ You can use `py_pushover` to verify if a group key or user key is valid.
 
 1. Create an object with the `PushManager` class:
 
-    pm = py_po.PushManager(<app_token>)
+        pm = py_po.PushManager(<app_token>)
 
 2. Validate the group/user
 
-    pm.validate_group(<group_token>)
-    pm.validate_user(<user_token>)
+        pm.validate_group(<group_token>)
+        pm.validate_user(<user_token>)
 

@@ -22,7 +22,7 @@ Callback URLS can be used instead of polling periodically the Pushover API.  Onc
 
 2. Push an Emergency Priority Message to user using the `push_message` method and save the receipt:
 
-       rec = pm.push_message('Warning!', priority=py_po.Priorities.Emergency, retry=30, expire=3600)
+        rec = pm.push_message('Warning!', priority=py_po.Priorities.Emergency, retry=30, expire=3600)
 
 3. Confirm that the message has been acknowledged:
 

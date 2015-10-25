@@ -6,18 +6,23 @@ Callback URLS can be used instead of polling periodically the Pushover API.  Onc
 
 ## Methods
 
-* `check_receipt` - Checks the receipt of an emergency priority notification.  Returns `True` if acknowledges; `False` if unacknowledged.  
-* `cancel_retries` - Cancels any further retries to notify the user of the emergency priority notification. 
+* `check_receipt` - 
+* `cancel_retries` - 
 
 ### `check_receipt`
 
-#### Inputs:
+Checks the receipt of an emergency priority notification.  Returns `True` if acknowledges; `False` if unacknowledged.  
+
+Inputs:
+-------
 * receipt (string) [optional] - the receipt of the Emergency Priority.  If no receipt if provided, then the latest sent notification is used.  If no receipt is found, and error occurs.  
 
 ### `cancel_retries`
 
-#### Inputs:
-* 
+Cancels any further retries to notify the user of the emergency priority notification. 
+Inputs:
+-------
+* receipt (string) [optional] - the receipt of the Emergency Priority.  If no receipt if provided, then the latest sent notification is used.  If no receipt is found, and error occurs.  
 
 ## Addl Parameters to `push_message`
 

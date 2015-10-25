@@ -26,12 +26,12 @@ Callback URLS can be used instead of polling periodically the Pushover API.  Onc
 
 3. Confirm that the message has been acknowledged:
 
-       import time
-       time_waiting = 0
-       while time_waiting > 3600:
-           time.sleep(30)
-           time_waiting += 30
-           if pm.check_reciept(rec):
+        import time
+        time_waiting = 0
+        while time_waiting > 3600:
+            time.sleep(30)
+            time_waiting += 30
+            if pm.check_reciept(rec):
                break
-       else:
+        else:
            raise SystemError("receipt checking timed out")

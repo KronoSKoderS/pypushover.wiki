@@ -6,9 +6,6 @@ Callback URLS can be used instead of polling periodically the Pushover API.  Onc
 
 ## Methods
 
-* `check_receipt` - 
-* `cancel_retries` - 
-
 ### `check_receipt`
 
 Checks the receipt of an emergency priority notification.  Returns `True` if acknowledges; `False` if unacknowledged.  

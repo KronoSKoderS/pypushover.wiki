@@ -15,7 +15,7 @@ The `PushManager` requires an app_token for the `send_message` method to work.
     `pm.push_message('Message Body')`
 
 ## Supported Add'l Parameters
-* `client` (string): user or group id to send the message to
+* `user` (string): user or group id to send the message to
 * `title` (string): your message's title, otherwise your app's name is used
 * `device` (string): your user's device name to send the message directly to that device 
 * `device` (list of strings): your user's devices names to send the message directly to that device

@@ -15,15 +15,15 @@ Sending Basic Messages
 
 1. Create an object of the `MessageManager` class:
 
-    >>> pm = py_po.message.MessageManager('<app_token>', '<group/user key>')
+    pm = py_po.message.MessageManager('<app_token>', '<group/user key>')
 
 2. Call the `send_message` method:
 
-    >>> pm.send_message('Message Body')
+    pm.send_message('Message Body')
 
 ## Using the function call:
 
-    >>> py_po.message.send_message('<app_token>', '<group/user key>')
+    py_po.message.send_message('<app_token>', '<group/user key>')
 
 Sending Emergency Priority Messages
 -----------------------------------

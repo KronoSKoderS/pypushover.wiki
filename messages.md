@@ -16,6 +16,8 @@ Sending Basic Messages
 1. Create an object of the `MessageManager` class
 2. Call the `send_message` method
 
+Example:
+
     >>> pm = py_po.message.MessageManager('<app_token>', '<group/user key>')
     >>> pm.send_message('Message Body')
 

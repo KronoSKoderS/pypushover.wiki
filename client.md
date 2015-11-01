@@ -8,9 +8,9 @@ Creating a client:
 
 For the first time, creating a client requires the following steps:
 
-    1. Create an object of class type ClientManager and pass in your app token
-    2. Have the user login to the Pushover service with their email and password
-    3. Register your client service as a new device
+1. Create an object of class type ClientManager and pass in your app token
+2. Have the user login to the Pushover service with their email and password
+3. Register your client service as a new device
 
 While doing these steps, you'll receive a 'secret' and 'device_id'.  These are return with the `ClientManager.login`
 and `ClientManager.register_device` methods.  They are also stored in the `secret` and `device_id` properties.  This

@@ -16,8 +16,6 @@ Sending Basic Messages
 1. Create an object of the `MessageManager` class
 2. Call the `send_message` method
 
-Example:
-
     >>> pm = py_po.message.MessageManager('<app_token>', '<group/user key>')
     >>> pm.send_message('Message Body')
 
@@ -35,10 +33,8 @@ additional parameters are required:
 * `retry`
 * `expire`
 
-Example:
-
-    >>> pm.send_message('Emergency Message!', priority=py_po.PRIORITES.EMERGENCY, retry=30, expire=3600)
-    >>> py_po.message.send_message(
+    >>> res = pm.send_message('Emergency Message!', priority=py_po.PRIORITES.EMERGENCY, retry=30, expire=3600)
+    >>> res = py_po.message.send_message(
     ...     '<app_token>',
     ...     '<group/user key>',
     ...     'Emergency Message!',
@@ -46,6 +42,18 @@ Example:
     ...     retry=30,
     ...     expire=3600
     ... )
+
+After an emergency message is sent, it's status can be queried using `check_receipt`.  The parameter passed in, is the
+emergency messages response receipt parameter.
+
+    >>> pm.check_receipt(res['receipt'])
+    >>> py_po.message.check_receipt('app_token', res['receipt'])
+
+If you decide to cancel Pushover's repeated tries to send an Emergency Priority message, use the `cancel_retries` with
+the `receipt` parameter passed in.
+
+    >>> pm.cancel_retries(res['receipt'])
+    >>> py_po.message.cancel_retries('app_token', res['receipt'])
 
 Other Supported Add'l Parameters
 --------------------------------

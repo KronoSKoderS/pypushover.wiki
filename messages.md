@@ -33,6 +33,8 @@ additional parameters are required:
 * `retry`
 * `expire`
 
+Example:
+
     >>> pm.send_message('Emergency Message!', priority=py_po.PRIORITES.EMERGENCY, retry=30, expire=3600)
     >>> py_po.message.send_message(
     ...     '<app_token>',

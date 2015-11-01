@@ -41,8 +41,8 @@ dictionaries with items as [defined in the Pushover API](https://pushover.net/ap
 Clearing Messages from Pushover Server:
 ---------------------------------------
 Messages stored on the Pushover Server should be cleared after being presented to the user.  This is done using the
-`clear_server_messages` method.  Note: This only clears out the messages on Pushover's servers and not the local
-copy stored in the objects `messages` property.
+`clear_server_messages` method.  *Note: This only clears out the messages on Pushover's servers and not the local
+copy stored in the objects `messages` property.*
 
     >>> cm.clear_server_messages()
 

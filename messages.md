@@ -1,4 +1,6 @@
-# message - Message handling for the Pushover API
+===============================================
+message - Message handling for the Pushover API
+===============================================
 
 This module defines functions and classes used for handling messages sent to the Pushover servers.  Messages can be sent
 using either the MessageManager class or calling the functions directly.  Using the MessageManager class reduces the
@@ -14,16 +16,15 @@ Sending Basic Messages
 ## Using the `MessageManager` class:
 
 1. Create an object of the `MessageManager` class
-2. Call the `send_message` method
+2. Call the `send_message` method:
 
-_Example:_
-
-    >>> pm = py_po.message.MessageManager('<app_token>', '<group/user key>')
-    >>> pm.send_message('Message Body')
+        >>> import py_pushover as py_po
+        >>> pm = py_po.message.MessageManager('<app_token>', '<group/user key>')
+        >>> pm.push_message('Message Body')
 
 ## Using the function call:
 
-    >>> py_po.message.send_message('<app_token>', '<group/user key>')
+    >>> py_po.message.push_message('<app_token>', '<group/user key>')
 
 Sending Emergency Priority Messages
 -----------------------------------
@@ -35,10 +36,10 @@ additional parameters are required:
 * `retry`
 * `expire`
 
-_Example:_
+Below is an example:
 
-    >>> res = pm.send_message('Emergency Message!', priority=py_po.PRIORITES.EMERGENCY, retry=30, expire=3600)
-    >>> res = py_po.message.send_message(
+    >>> res = pm.send_message('Emergency Message!', priority=py_po.PRIORITIES.EMERGENCY, retry=30, expire=3600)
+    >>> res = py_po.message.push_message(
     ...     '<app_token>',
     ...     '<group/user key>',
     ...     'Emergency Message!',

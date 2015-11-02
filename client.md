@@ -1,4 +1,6 @@
-# client - Client Manager for the Pushover API
+============================================
+client - Client Manager for the Pushover API
+============================================
 
 This module defines classes and functions necessary to act as a Client to the Pushover servers.  For more details about
 the Pushover API for clients visit [their site](https://pushover.net/api/client)
@@ -30,7 +32,7 @@ If you already have a secret and device id, then you can pass those into the Cli
 
 Retrieving Messages:
 --------------------
-Messages are retrived from the Pushover Server by using the `retrieve_message` method.  Once called, all messages
+Messages are retrieved from the Pushover Server by using the `retrieve_message` method.  Once called, all messages
 stored on the Pushover servers are then stored into the `messages` property.  These messages are a list of
 dictionaries with items as [defined in the Pushover API](https://pushover.net/api/client#download).
 
@@ -41,8 +43,8 @@ dictionaries with items as [defined in the Pushover API](https://pushover.net/ap
 Clearing Messages from Pushover Server:
 ---------------------------------------
 Messages stored on the Pushover Server should be cleared after being presented to the user.  This is done using the
-`clear_server_messages` method.  *Note: This only clears out the messages on Pushover's servers and not the local
-copy stored in the objects `messages` property.*
+`clear_server_messages` method.  Note: This only clears out the messages on Pushover's servers and not the local
+copy stored in the objects `messages` property.
 
     >>> cm.clear_server_messages()
 

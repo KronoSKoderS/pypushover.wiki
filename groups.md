@@ -47,8 +47,8 @@ User Management for a Group:
 You can also add specifying information for the user:
 
     >>> gm.add_user('user_key',
-    >>>     device='android',
-    >>>     memo='Users android device')  # adds only device 'android' for user to group.  Attach a memo to the addition
+    ...     device='android',
+    ...     memo='Users android device')  # adds only device 'android' for user to group.  Attach a memo to the addition
 
 
 ## Removing a user:

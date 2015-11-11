@@ -15,7 +15,7 @@ Below is a basic example of how to send a message using the `py_pushover` module
 
 py_pushover is available using pip:
 
-    pip install py-pushover
+    pip install py_pushover
 
 ## Manual Installation
 
